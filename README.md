@@ -21,6 +21,22 @@ Bring your own agents. We bring the governance.
 | [herd-repo-github](https://github.com/herd-ag/herd-repo-github) | Repository operations adapter |
 | [herd-notify-slack](https://github.com/herd-ag/herd-notify-slack) | Notification output adapter |
 
+## How It Works
+
+Define your team in a single topology file — roles, authority boundaries,
+execution engine, and craft standards. The Herd scaffolds a complete
+governance structure:
+
+- **Roles** with canonical definitions and rich personality files
+- **Authority model** — who can draft, who can approve, who can merge
+- **Coordinator (Mao)** — routes work, captures decisions, exercises judgment
+- **QA gates** — tiered validation from automated lint to architectural review
+- **Multi-team topology** — multiple machines, multiple engines, one governance layer
+- **Capability-aware routing** — leader distributes work based on node capacity
+
+The architect directs. The coordinator manages. The agents execute.
+The governance holds — whether you're at your desk or on your phone.
+
 ## Quick Start
 
 ```bash
